@@ -4,11 +4,11 @@
 
 > Hands-on firmware exercises covering ESP32 and Arduino programming, sensor data, peripheral control, and device-to-device communication.
 >
-> **Generated:** 2026-12-02 02:45 UTC · **Refresh:** daily by GitHub Actions
+> **Generated:** 2026-12-02 10:06 UTC · **Refresh:** daily by GitHub Actions
 
 | Firmware examples | Source lines | Sensor/input types | Interface types |
 |:---:|:---:|:---:|:---:|
-| **9** | **323** | **2** | **5** |
+| **11** | **452** | **2** | **5** |
 
 ## Project overview
 
@@ -23,6 +23,8 @@ The table is regenerated from the source files in `esp32/`. Detected concepts ar
 
 | Activity | Engineering concepts detected | Non-blank lines |
 |---|---|---:|
+| [Act005 Can Receiver](esp32/act005_CAN_receiver.ino) | UART / serial, SSD1306 OLED | 58 |
+| [Act005 Can Transmitter](esp32/act005_CAN_transmitter.ino) | DHT11 temperature and humidity sensor, UART / serial | 71 |
 | [01 · Digital and analog I/O](esp32/activity_01_digital_analog_io.ino) | Analog input / potentiometer, GPIO digital I/O, PWM output, UART / serial | 16 |
 | [02 · Serial control and DHT11 monitoring](esp32/activity_02_serial_communication.ino) | DHT11 temperature and humidity sensor, GPIO digital I/O, UART / serial | 43 |
 | [03 · Bluetooth serial control and monitoring](esp32/activity_03_bt_serial_communication.ino) | ESP32, DHT11 temperature and humidity sensor, GPIO digital I/O, UART / serial, Bluetooth Classic serial | 49 |
@@ -43,20 +45,20 @@ Capabilities below are included only when the generator finds evidence in the fi
 
 ### Sensors
 
-- **DHT11 temperature and humidity sensor:** [activity_02_serial_communication.ino](esp32/activity_02_serial_communication.ino), [activity_03_bt_serial_communication.ino](esp32/activity_03_bt_serial_communication.ino), [activity_03_slave.ino](esp32/activity_03_slave.ino), [activity_03b_bt_dht_monitoring.ino](esp32/activity_03b_bt_dht_monitoring.ino), [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino)
+- **DHT11 temperature and humidity sensor:** [act005_CAN_transmitter.ino](esp32/act005_CAN_transmitter.ino), [activity_02_serial_communication.ino](esp32/activity_02_serial_communication.ino), [activity_03_bt_serial_communication.ino](esp32/activity_03_bt_serial_communication.ino), [activity_03_slave.ino](esp32/activity_03_slave.ino), [activity_03b_bt_dht_monitoring.ino](esp32/activity_03b_bt_dht_monitoring.ino), [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino)
 - **Analog input / potentiometer:** [activity_01_digital_analog_io.ino](esp32/activity_01_digital_analog_io.ino), [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino), [test.ino](esp32/test.ino)
 
 ### Hardware interfaces
 
 - **GPIO digital I/O:** [activity_01_digital_analog_io.ino](esp32/activity_01_digital_analog_io.ino), [activity_02_serial_communication.ino](esp32/activity_02_serial_communication.ino), [activity_03_bt_serial_communication.ino](esp32/activity_03_bt_serial_communication.ino), [activity_03_slave.ino](esp32/activity_03_slave.ino), [activity_03a_bt_led_control.ino](esp32/activity_03a_bt_led_control.ino)
 - **PWM output:** [activity_01_digital_analog_io.ino](esp32/activity_01_digital_analog_io.ino)
-- **UART / serial:** [activity_01_digital_analog_io.ino](esp32/activity_01_digital_analog_io.ino), [activity_02_serial_communication.ino](esp32/activity_02_serial_communication.ino), [activity_03_bt_serial_communication.ino](esp32/activity_03_bt_serial_communication.ino), [activity_03_master.ino](esp32/activity_03_master.ino), [activity_03_slave.ino](esp32/activity_03_slave.ino), [activity_03a_bt_led_control.ino](esp32/activity_03a_bt_led_control.ino), [activity_03b_bt_dht_monitoring.ino](esp32/activity_03b_bt_dht_monitoring.ino), [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino), [test.ino](esp32/test.ino)
+- **UART / serial:** [act005_CAN_receiver.ino](esp32/act005_CAN_receiver.ino), [act005_CAN_transmitter.ino](esp32/act005_CAN_transmitter.ino), [activity_01_digital_analog_io.ino](esp32/activity_01_digital_analog_io.ino), [activity_02_serial_communication.ino](esp32/activity_02_serial_communication.ino), [activity_03_bt_serial_communication.ino](esp32/activity_03_bt_serial_communication.ino), [activity_03_master.ino](esp32/activity_03_master.ino), [activity_03_slave.ino](esp32/activity_03_slave.ino), [activity_03a_bt_led_control.ino](esp32/activity_03a_bt_led_control.ino), [activity_03b_bt_dht_monitoring.ino](esp32/activity_03b_bt_dht_monitoring.ino), [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino), [test.ino](esp32/test.ino)
 - **Bluetooth Classic serial:** [activity_03_bt_serial_communication.ino](esp32/activity_03_bt_serial_communication.ino), [activity_03_master.ino](esp32/activity_03_master.ino), [activity_03_slave.ino](esp32/activity_03_slave.ino), [activity_03a_bt_led_control.ino](esp32/activity_03a_bt_led_control.ino), [activity_03b_bt_dht_monitoring.ino](esp32/activity_03b_bt_dht_monitoring.ino)
 - **I2C:** [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino)
 
 ### Peripherals
 
-- **SSD1306 OLED:** [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino)
+- **SSD1306 OLED:** [act005_CAN_receiver.ino](esp32/act005_CAN_receiver.ino), [activity_04_i2c_communication.ino](esp32/activity_04_i2c_communication.ino)
 - **Servo motor:** [test.ino](esp32/test.ino)
 
 ## Suggested engineering progression
